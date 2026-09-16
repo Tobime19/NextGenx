@@ -274,7 +274,7 @@ function initHeaderAndNav() {
   const ctaBtn = document.getElementById('cta-btn');
   if (ctaBtn) {
     ctaBtn.addEventListener('click', () => {
-      window.open('https://wa.me/919990533511', '_blank');
+      window.open('https://wa.me/919217484565', '_blank');
     });
   }
 }
