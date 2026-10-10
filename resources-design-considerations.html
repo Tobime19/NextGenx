@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-39YRSFZ8RH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-39YRSFZ8RH');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design Considerations for Manufactured Components | NextGen Engineering Works</title>
+  <meta name="description" content="Design for Manufacturability (DFM) rules for industrial parts: wall thickness, corner radii, draft angles, and tolerancing strategies to cut production cost.">
+  
+  <!-- Modern Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo"><img src="nextgen.png" class="logo-img" alt="NextGen Logo">NextGen<span>.</span><svg class="indian-flag" viewBox="0 0 9 6" width="16" height="11" style="vertical-align: middle; margin-left: 6px; border-radius: 1px; box-shadow: 0 1px 2px rgba(0,0,0,0.15); display: inline-block;"><rect width="9" height="2" fill="#FF9933"/><rect y="2" width="9" height="2" fill="#FFFFFF"/><rect y="4" width="9" height="2" fill="#128807"/><circle cx="4.5" cy="3" r="0.8" fill="none" stroke="#000080" stroke-width="0.12"/><circle cx="4.5" cy="3" r="0.15" fill="#000080"/><path d="M4.5 2.2v1.6 M3.7 3h1.6 M4 2.5l1 1 M4 3.5l1-1" stroke="#000080" stroke-width="0.08"/></svg></a>
+      <button class="mobile-nav-toggle" aria-label="Toggle Navigation">☰</button>
+      <div class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="capabilities.html">Capabilities</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="resources.html" class="active">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="nav-cta" id="cta-btn">Get Quote</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container" style="padding-top: 5.5rem;">
+    
+    <!-- Breadcrumb -->
+    <div class="crumbs">
+      <a href="index.html">Home</a>
+      <span class="sep">/</span>
+      <a href="resources.html">Resources</a>
+      <span class="sep">/</span>
+      <span class="current">Component Design (DFM)</span>
+    </div>
+
+    <!-- Editorial Header -->
+    <div class="phead">
+      <span class="eyebrow">Technical Guide 03 / Engineering</span>
+      <h1>Design Considerations for Manufactured Components (DFM)</h1>
+      <p class="lede">A mechanical engineer's guide to Design for Manufacturability. Discover how small adjustments to internal corner radii, wall transitions, and draft angles dramatically reduce machine shop cycle time while preventing stress fractures.</p>
+    </div>
+
+    <!-- Article Split with Sticky Table of Contents -->
+    <div class="article-split">
+      <!-- Sticky Sidebar TOC -->
+      <aside class="toc-sidebar">
+        <div class="toc-title">Guide Contents</div>
+        <ul class="toc-list">
+          <li><a href="#dfm-core" class="active">1. Principles of DFM</a></li>
+          <li><a href="#wall-thickness">2. Uniform Wall Transitions</a></li>
+          <li><a href="#radii">3. Corner Radii vs Tooling</a></li>
+          <li><a href="#draft">4. Draft Angles & Undercuts</a></li>
+          <li><a href="#matrix">5. Feature Trade-off Table</a></li>
+          <li><a href="#faq">6. Frequently Asked Questions</a></li>
+        </ul>
+      </aside>
+
+      <!-- Article Body -->
+      <article class="prose">
+        <section id="dfm-core">
+          <h2>1. The Core Principles of Design for Manufacturability</h2>
+          <p>Over 70% of a component's final manufacturing cost is locked in during the initial 3D CAD design phase. Once a drawing specifies square internal corners, knife-edge wall transitions, or unrealistic whole-part tolerances, the machine shop is forced into expensive secondary setups such as EDM wire-cutting or micro-tooling.</p>
+          <p>Designing for manufacturability (DFM) does not mean compromising functional strength; it means aligning geometry with the natural kinematics of rotating cutting tools, structural weldments, and demoulding draft physics.</p>
+        </section>
+
+        <section id="wall-thickness">
+          <h2>2. Uniform Wall Transitions & Thermal Sink Prevention</h2>
+          <p>In both polymer mouldings and welded steel structures, abrupt changes in wall thickness create severe thermal differentials. Thick cross-sections cool and solidify far slower than adjoining thin ribs.</p>
+          <ul>
+            <li><strong>Plastic Tooling:</strong> Maintain nominal walls between 2.5 mm and 4.0 mm. Transition between thick and thin walls using smooth 3:1 tapers to eliminate sink marks and internal shrinkage voids.</li>
+            <li><strong>Welded Steel Structures:</strong> Joining an 8 mm gusset to a 20 mm base plate without proper pre-heating causes heat dissipation into the heavier plate, leading to brittle weld roots. Equalize stiffness using stepped reinforcement plates.</li>
+          </ul>
+        </section>
+
+        <section id="radii">
+          <h2>3. Internal Corner Radii vs Machining Economics</h2>
+          <p>All rotating milling cutters produce cylindrical corners. Designing sharp, square 90° internal vertical corners on a machined steel block is physically impossible with standard rotary end mills and requires slow, expensive EDM die-sinking.</p>
+          <p>Always specify an internal corner radius at least <strong>10% larger than the milling cutter radius</strong> (e.g. specify R6.5 mm corner for a standard 12 mm end mill). This allows the CNC tool to sweep smoothly around the corner without stopping, preventing cutter chatter, surface gouges, and tool breakage.</p>
+        </section>
+
+        <section id="draft">
+          <h2>4. Draft Angles & Eliminating Costly Undercuts</h2>
+          <p>Any feature that creates an undercut perpendicular to the primary direction of tool pull or mould separation requires complex sliding mechanisms, collapsible cores, or additional CNC machining setups:</p>
+          <ul>
+            <li><strong>Mould Draft:</strong> Apply 1.5° minimum draft on all vertical cavity faces. Textured or ribbed faces require an additional 1° of draft per 0.025 mm of texture depth.</li>
+            <li><strong>Avoid Deep Undercuts:</strong> Redesign internal side tabs into through-holes or open snap-fits that can be formed directly along the primary parting line.</li>
+          </ul>
+        </section>
+
+        <section id="matrix">
+          <h2>5. DFM Feature vs Cost Impact Matrix</h2>
+          <div class="tech-table-wrapper">
+            <table class="tech-table">
+              <thead>
+                <tr>
+                  <th>Geometric Feature</th>
+                  <th>Costly Design Pattern</th>
+                  <th>Recommended DFM Solution</th>
+                  <th>Manufacturing Benefit</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Internal Pocket Corners</strong></td>
+                  <td>Sharp 90° square corners</td>
+                  <td>Add R ≥ 3 mm fillet radius</td>
+                  <td>Eliminates EDM; 40% faster milling</td>
+                </tr>
+                <tr>
+                  <td><strong>Pocket Depth Ratio</strong></td>
+                  <td>Depth &gt; 5× tool diameter</td>
+                  <td>Limit depth to ≤ 3× cutter Ø</td>
+                  <td>Prevents cutter deflection and taper</td>
+                </tr>
+                <tr>
+                  <td><strong>Wall Thickness</strong></td>
+                  <td>Abrupt 10 mm to 2 mm steps</td>
+                  <td>Smooth 3:1 chamfer transition</td>
+                  <td>Prevents sink marks and weld stress</td>
+                </tr>
+                <tr>
+                  <td><strong>Tolerancing</strong></td>
+                  <td>Universal ±0.01 mm block</td>
+                  <td>±0.02 mm on fits, ±0.1 mm uncalled</td>
+                  <td>Avoids scrap and unnecessary CMM time</td>
+                </tr>
+                <tr>
+                  <td><strong>Tapped Holes</strong></td>
+                  <td>Thread depth &gt; 3× bolt diameter</td>
+                  <td>Limit thread depth to 1.5× to 2× Ø</td>
+                  <td>Prevents tap breakage in blind holes</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="faq" class="faq-section">
+          <h2>6. Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                What is the minimum internal radius NextGen recommends for CNC pockets?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>We recommend a minimum radius of 3.0 mm (allowing use of a rigid 5 mm or 6 mm end mill). Pockets deeper than 40 mm should utilize R6 mm or larger to prevent long-reach tool chatter.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                How does NextGen perform DFM reviews on customer CAD files?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Upon receiving your 3D STEP file and 2D drawing, our tooling engineers inspect wall thickness uniformity, draft angles, thread depth ratios, and cutter accessibility, highlighting any geometry that would unnecessarily drive up cost before issuing a final quotation.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                When should a part be fabricated rather than machined from a solid block?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>If material removal exceeds 60% of the raw billet weight, fabricating the component from welded plate and structural channel, followed by localized finish-machining of datum faces, is typically far more economical than milling from solid bar stock.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Related Guides -->
+        <section style="margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid var(--border-color);">
+          <h3>Related Engineering Guides</h3>
+          <div class="tech-grid" style="grid-template-columns: 1fr 1fr;">
+            <div class="tech-card">
+              <span class="card-num">GUIDE 02 / MACHINING</span>
+              <h4 class="card-title">CNC Machining Fundamentals</h4>
+              <p class="card-desc">Speeds, feeds, and tool deflection constraints governing steel component milling.</p>
+              <a href="resources-cnc-machining.html" class="card-link">Read Guide →</a>
+            </div>
+            <div class="tech-card">
+              <span class="card-num">GUIDE 08 / CHECKLIST</span>
+              <h4 class="card-title">Product Customization Checklist</h4>
+              <p class="card-desc">A pre-flight technical checklist for plant managers specifying custom machinery.</p>
+              <a href="resources-customization-checklist.html" class="card-link">Read Guide →</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- In-Guide Inquiry CTA -->
+        <div style="background: var(--surface-dim); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 2rem; margin-top: 3rem; text-align: center;">
+          <h3 style="margin-top: 0; color: var(--secondary);">Request a DFM Engineering Review</h3>
+          <p style="margin-bottom: 1.5rem; color: var(--text-secondary);">Send your CAD files to NextGen for practical diemaker feedback and cost-reduction recommendations.</p>
+          <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <a href="contact.html#inquiry-form-section" class="btn-primary" style="padding: 10px 20px;">Upload CAD for DFM</a>
+            <a href="https://wa.me/919217484565?text=Hello%20NextGen%2C%20I%20have%20a%20CAD%20model%20to%20review%20for%20DFM." target="_blank" class="btn-secondary" style="padding: 10px 20px;">WhatsApp Engineer</a>
+          </div>
+        </div>
+
+      </article>
+    </div>
+
+  </main>
+
+  <!-- Industrial Footer -->
+  <footer class="footer" style="margin-top: 5rem;">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><img src="nextgen.png" class="logo-img" alt="NextGen Logo">NextGen<span>.</span><svg class="indian-flag" viewBox="0 0 9 6" width="16" height="11" style="vertical-align: middle; margin-left: 6px; border-radius: 1px; box-shadow: 0 1px 2px rgba(0,0,0,0.15); display: inline-block;"><rect width="9" height="2" fill="#FF9933"/><rect y="2" width="9" height="2" fill="#FFFFFF"/><rect y="4" width="9" height="2" fill="#128807"/><circle cx="4.5" cy="3" r="0.8" fill="none" stroke="#000080" stroke-width="0.12"/><circle cx="4.5" cy="3" r="0.8" fill="#000080"/><path d="M4.5 2.2v1.6 M3.7 3h1.6 M4 2.5l1 1 M4 3.5l1-1" stroke="#000080" stroke-width="0.08"/></svg></a>
+          <p class="footer-desc">Specialized in precision manufacturing of industrial moulds and heavy machinery since 2003.</p>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="capabilities.html">Capabilities</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Related Capabilities</h4>
+          <ul class="footer-links">
+            <li><a href="capabilities-cnc-machining.html">CNC Machining</a></li>
+            <li><a href="capabilities-plastic-mould-manufacturing.html">Plastic Mould Manufacturing</a></li>
+            <li><a href="capabilities-custom-manufacturing.html">Custom Manufacturing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Contact</h4>
+          <p style="font-size: 0.85rem; color: #94a3b8; line-height: 1.6;">Mayapuri Industrial Area Phase II, New Delhi 110064<br>Phone: <a href="tel:+919217484565" style="color: #fff;">+91 9217484565</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">© 2024 NextGen Engineering Works. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+    <!-- Floating WhatsApp Widget -->
+  <a href="https://wa.me/919217484565?text=Hello%20NextGen%20Engineering%20Works%2C%20I%20would%20like%20to%20inquire%20about%20your%20products%20and%20services." target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp">
+    <span class="whatsapp-tooltip">Chat with us on WhatsApp</span>
+    <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.301-.15-1.78-.878-2.056-.979-.275-.1-.476-.15-.677.15-.2.301-.777.979-.953 1.18-.175.201-.351.226-.652.075-.301-.15-1.271-.469-2.42-1.494-.894-.798-1.498-1.784-1.674-2.085-.175-.301-.019-.464.132-.614.136-.135.301-.351.452-.527.15-.175.201-.301.301-.502.1-.201.05-.376-.025-.526-.075-.15-.677-1.632-.928-2.234-.244-.587-.492-.507-.677-.516-.175-.008-.376-.01-.577-.01-.201 0-.527.075-.803.376s-1.054 1.029-1.054 2.509 1.079 2.91 1.229 3.111c.15.201 2.122 3.24 5.141 4.544.718.31 1.279.496 1.716.635.721.23 1.378.197 1.897.12.578-.087 1.78-.727 2.03-1.43.25-.702.25-1.304.175-1.43-.075-.126-.276-.201-.577-.351z"/>
+      <path d="M12.004 2C6.484 2 2 6.484 2 12.004c0 1.95.564 3.771 1.541 5.313L2 22l4.828-1.509A9.957 9.957 0 0 0 12.004 22C17.524 22 22 17.524 22 12.004 22 6.484 17.524 2 12.004 2zm0 18.274c-1.644 0-3.167-.478-4.457-1.303l-.32-.206-2.862.894.908-2.778-.225-.339A8.253 8.253 0 0 1 3.731 12.004c0-4.562 3.711-8.273 8.273-8.273 4.562 0 8.273 3.711 8.273 8.273 0 4.562-3.711 8.274-8.273 8.274z"/>
+    </svg>
+  </a>
+
+  <!-- Core Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>

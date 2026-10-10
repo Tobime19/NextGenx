@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-39YRSFZ8RH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-39YRSFZ8RH');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manufacturing Quotation Preparation | Technical Guide | NextGen</title>
+  <meta name="description" content="Procurement guide on preparing industrial manufacturing RFQs: 2D blueprints, material equivalents, separate tooling costs, delivery terms, and getting fast quotes.">
+  
+  <!-- Modern Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo"><img src="nextgen.png" class="logo-img" alt="NextGen Logo">NextGen<span>.</span><svg class="indian-flag" viewBox="0 0 9 6" width="16" height="11" style="vertical-align: middle; margin-left: 6px; border-radius: 1px; box-shadow: 0 1px 2px rgba(0,0,0,0.15); display: inline-block;"><rect width="9" height="2" fill="#FF9933"/><rect y="2" width="9" height="2" fill="#FFFFFF"/><rect y="4" width="9" height="2" fill="#128807"/><circle cx="4.5" cy="3" r="0.8" fill="none" stroke="#000080" stroke-width="0.12"/><circle cx="4.5" cy="3" r="0.15" fill="#000080"/><path d="M4.5 2.2v1.6 M3.7 3h1.6 M4 2.5l1 1 M4 3.5l1-1" stroke="#000080" stroke-width="0.08"/></svg></a>
+      <button class="mobile-nav-toggle" aria-label="Toggle Navigation">☰</button>
+      <div class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="capabilities.html">Capabilities</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="resources.html" class="active">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="nav-cta" id="cta-btn">Get Quote</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container" style="padding-top: 5.5rem;">
+    
+    <!-- Breadcrumb -->
+    <div class="crumbs">
+      <a href="index.html">Home</a>
+      <span class="sep">/</span>
+      <a href="resources.html">Resources</a>
+      <span class="sep">/</span>
+      <span class="current">Manufacturing Quotation Preparation</span>
+    </div>
+
+    <!-- Editorial Header -->
+    <div class="phead">
+      <span class="eyebrow">Technical Guide 07 / Procurement</span>
+      <h1>Manufacturing Quotation Preparation: Structuring an Airtight RFQ</h1>
+      <p class="lede">A procurement handbook for engineering buyers: preparing unambiguous 2D drawing callouts, nominating raw material grades, structuring tooling and unit costs as separate lines, and accelerating vendor turnaround.</p>
+    </div>
+
+    <!-- Article Split with Sticky Table of Contents -->
+    <div class="article-split">
+      <!-- Sticky Sidebar TOC -->
+      <aside class="toc-sidebar">
+        <div class="toc-title">Guide Contents</div>
+        <ul class="toc-list">
+          <li><a href="#rfq-value" class="active">1. The Value of Clear RFQs</a></li>
+          <li><a href="#blueprints">2. Blueprint Callout Standards</a></li>
+          <li><a href="#materials">3. Material Nominations</a></li>
+          <li><a href="#unbundling">4. Unbundling Tool vs Part</a></li>
+          <li><a href="#checklist">5. RFQ Comparison Matrix</a></li>
+          <li><a href="#faq">6. Frequently Asked Questions</a></li>
+        </ul>
+      </aside>
+
+      <!-- Article Body -->
+      <article class="prose">
+        <section id="rfq-value">
+          <h2>1. The Anatomy of an Efficient Engineering RFQ</h2>
+          <p>When an engineering RFQ arrives at an industrial manufacturer with missing raw material grades, uncalled tolerance standards, or ambiguous batch volume projections, quoting engineers are forced to make conservative assumptions. These safety cushions inevitably inflate quoted prices and lengthen quotation lead times.</p>
+          <p>An airtight technical RFQ communicates exact mechanical requirements up front, allowing diemakers to calculate raw stock weights, machine cutting times, and heat treatment cycles down to the hour. At NextGen, an unambiguous inquiry yields an itemized quotation within 24 to 48 hours.</p>
+        </section>
+
+        <section id="blueprints">
+          <h2>2. Blueprint Callout Standards: Combining 3D Models with 2D Prints</h2>
+          <p>A 3D solid model (STEP or IGES) defines nominal shape, but it does NOT convey engineering intent:</p>
+          <ul>
+            <li><strong>The 3D CAD File:</strong> Provides volume, toolpath geometry, and curved surfaces.</li>
+            <li><strong>The 2D PDF Drawing:</strong> Specifies critical datum faces, bearing bore tolerances (e.g. Ø50 H7), thread pitches (e.g. M12 × 1.75), internal surface roughness (Ra), and critical heat treatment hardness (e.g. 45–50 HRC).</li>
+            <li><strong>Uncalled Tolerances:</strong> Explicitly state a general tolerance standard in the title block (e.g. "Uncalled dimensions to ISO 2768-m"). This prevents machinists from treating a loose structural clearance like an expensive aerospace tolerance.</li>
+          </ul>
+        </section>
+
+        <section id="materials">
+          <h2>3. Material Nominations & Equivalents</h2>
+          <p>Always specify the exact metallurgical standard rather than generic trade terms. Saying "iron" or "hard steel" introduces ambiguity:</p>
+          <ul>
+            <li><strong>Carbon Steel:</strong> Specify "EN8 / 080M40 / AISI 1040 Normalized" instead of "medium carbon steel".</li>
+            <li><strong>Structural Steel:</strong> Specify "IS 2062 Grade E250 / ASTM A36" instead of "mild steel plate".</li>
+            <li><strong>Tool Steel:</strong> Specify "P20 pre-hardened (28–32 HRC)" or "H13 / DIN 1.2344" for wear dies.</li>
+            <li><strong>Polymer Moulds:</strong> Specify "100% Virgin Polypropylene Homopolymer MFI 10–12" for paver moulds to ensure repeatable demoulding elasticity.</li>
+          </ul>
+        </section>
+
+        <section id="unbundling">
+          <h2>4. Unbundling Capital Tooling from Recurring Piece Costs</h2>
+          <p>When ordering custom moulds, diestock, or fabricated machinery, insist that quotations separate three fundamental numbers:</p>
+          <ol>
+            <li><strong>Non-Recurring Engineering & Tooling (NRE):</strong> The one-time cost to design the CAD model, cut the CNC steel cavity die, and conduct initial trials.</li>
+            <li><strong>Recurring Batch / Piece Price:</strong> The actual per-unit manufacturing cost at specified batch tiers (e.g. 500 pcs vs 2,000 pcs).</li>
+            <li><strong>Lead Time to First Article:</strong> The exact date for sample inspection before full production run release.</li>
+          </ol>
+          <p>Bundling tool and piece price obscures which variable you are paying for and makes volume scaling difficult to evaluate.</p>
+        </section>
+
+        <section id="checklist">
+          <h2>5. RFQ Information Checklist Matrix</h2>
+          <div class="tech-table-wrapper">
+            <table class="tech-table">
+              <thead>
+                <tr>
+                  <th>RFQ Parameter</th>
+                  <th>Vague Specification</th>
+                  <th>Best-Practice Engineering Callout</th>
+                  <th>Commercial Impact</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Material Grade</strong></td>
+                  <td>"Good quality steel"</td>
+                  <td>"EN8 / 080M40 Normalized Round Bar"</td>
+                  <td>Eliminates raw material pricing buffer</td>
+                </tr>
+                <tr>
+                  <td><strong>Tolerancing</strong></td>
+                  <td>No tolerance block</td>
+                  <td>"Bores: ±0.02 mm; General: ISO 2768-m"</td>
+                  <td>Prevents over-machining non-critical faces</td>
+                </tr>
+                <tr>
+                  <td><strong>Surface Finish</strong></td>
+                  <td>"Smooth mirror finish"</td>
+                  <td>"Ra 1.6 µm datum faces; Ra 3.2 µm rest"</td>
+                  <td>Avoids 200% unnecessary grinding cost</td>
+                </tr>
+                <tr>
+                  <td><strong>Batch Quantities</strong></td>
+                  <td>"Need regular supply"</td>
+                  <td>"Batch 1: 500 pcs; Annual: 3,000 pcs"</td>
+                  <td>Permits bulk raw stock procurement discounts</td>
+                </tr>
+                <tr>
+                  <td><strong>Delivery Terms</strong></td>
+                  <td>"Deliver to my site"</td>
+                  <td>"Ex-Works Mayapuri or Door Delivery Pin 110064"</td>
+                  <td>Clear freight and transit insurance accounting</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="faq" class="faq-section">
+          <h2>6. Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                What is NextGen's standard quotation turnaround time?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Standard machinery and tooling inquiries with complete 2D drawings or capacity requirements receive a formal itemized quotation within 24 to 48 working hours.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                Can NextGen quote from a physical sample without CAD files?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Yes. If you have an existing paver mould, turned shaft, or machine component, you can bring or courier the sample to our Mayapuri facility. Our engineers reverse-engineer dimensions with verniers and micrometers to generate CAD blueprints for quoting.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                Are price quotes inclusive of GST and transport?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>All NextGen quotations explicitly state base manufacturing cost, applicable GST (typically 18% under HSN engineering codes), and freight transport charges separately so buyers can evaluate true landed costs.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Related Guides -->
+        <section style="margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid var(--border-color);">
+          <h3>Related Engineering Guides</h3>
+          <div class="tech-grid" style="grid-template-columns: 1fr 1fr;">
+            <div class="tech-card">
+              <span class="card-num">GUIDE 03 / DFM</span>
+              <h4 class="card-title">Component Design Considerations</h4>
+              <p class="card-desc">Design adjustments that prevent unnecessary machining hours and lower quotes.</p>
+              <a href="resources-design-considerations.html" class="card-link">Read Guide →</a>
+            </div>
+            <div class="tech-card">
+              <span class="card-num">GUIDE 08 / CHECKLIST</span>
+              <h4 class="card-title">Product Customization Checklist</h4>
+              <p class="card-desc">Complete pre-flight checklist for plant owners specifying custom machinery.</p>
+              <a href="resources-customization-checklist.html" class="card-link">Read Guide →</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- In-Guide Inquiry CTA -->
+        <div style="background: var(--surface-dim); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 2rem; margin-top: 3rem; text-align: center;">
+          <h3 style="margin-top: 0; color: var(--secondary);">Ready to Submit a Technical RFQ?</h3>
+          <p style="margin-bottom: 1.5rem; color: var(--text-secondary);">Send your drawings or product requirements directly to our engineering desk in Mayapuri for an itemized quote within 24–48 hours.</p>
+          <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <a href="contact.html#inquiry-form-section" class="btn-primary" style="padding: 10px 20px;">Submit RFQ Online</a>
+            <a href="https://wa.me/919217484565?text=Hello%20NextGen%2C%20I%20have%20an%20RFQ%20drawing%20to%20submit%20for%20quotation." target="_blank" class="btn-secondary" style="padding: 10px 20px;">WhatsApp Engineering Desk</a>
+          </div>
+        </div>
+
+      </article>
+    </div>
+
+  </main>
+
+  <!-- Industrial Footer -->
+  <footer class="footer" style="margin-top: 5rem;">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><img src="nextgen.png" class="logo-img" alt="NextGen Logo">NextGen<span>.</span><svg class="indian-flag" viewBox="0 0 9 6" width="16" height="11" style="vertical-align: middle; margin-left: 6px; border-radius: 1px; box-shadow: 0 1px 2px rgba(0,0,0,0.15); display: inline-block;"><rect width="9" height="2" fill="#FF9933"/><rect y="2" width="9" height="2" fill="#FFFFFF"/><rect y="4" width="9" height="2" fill="#128807"/><circle cx="4.5" cy="3" r="0.8" fill="none" stroke="#000080" stroke-width="0.12"/><circle cx="4.5" cy="3" r="0.8" fill="#000080"/><path d="M4.5 2.2v1.6 M3.7 3h1.6 M4 2.5l1 1 M4 3.5l1-1" stroke="#000080" stroke-width="0.08"/></svg></a>
+          <p class="footer-desc">Specialized in precision manufacturing of industrial moulds and heavy machinery since 2003.</p>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="capabilities.html">Capabilities</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Related Capabilities</h4>
+          <ul class="footer-links">
+            <li><a href="capabilities-plastic-mould-manufacturing.html">Plastic Mould Manufacturing</a></li>
+            <li><a href="capabilities-cnc-machining.html">CNC Machining</a></li>
+            <li><a href="capabilities-custom-manufacturing.html">Custom Manufacturing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Contact</h4>
+          <p style="font-size: 0.85rem; color: #94a3b8; line-height: 1.6;">Mayapuri Industrial Area Phase II, New Delhi 110064<br>Phone: <a href="tel:+919217484565" style="color: #fff;">+91 9217484565</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">© 2024 NextGen Engineering Works. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+    <!-- Floating WhatsApp Widget -->
+  <a href="https://wa.me/919217484565?text=Hello%20NextGen%20Engineering%20Works%2C%20I%20would%20like%20to%20inquire%20about%20your%20products%20and%20services." target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp">
+    <span class="whatsapp-tooltip">Chat with us on WhatsApp</span>
+    <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.301-.15-1.78-.878-2.056-.979-.275-.1-.476-.15-.677.15-.2.301-.777.979-.953 1.18-.175.201-.351.226-.652.075-.301-.15-1.271-.469-2.42-1.494-.894-.798-1.498-1.784-1.674-2.085-.175-.301-.019-.464.132-.614.136-.135.301-.351.452-.527.15-.175.201-.301.301-.502.1-.201.05-.376-.025-.526-.075-.15-.677-1.632-.928-2.234-.244-.587-.492-.507-.677-.516-.175-.008-.376-.01-.577-.01-.201 0-.527.075-.803.376s-1.054 1.029-1.054 2.509 1.079 2.91 1.229 3.111c.15.201 2.122 3.24 5.141 4.544.718.31 1.279.496 1.716.635.721.23 1.378.197 1.897.12.578-.087 1.78-.727 2.03-1.43.25-.702.25-1.304.175-1.43-.075-.126-.276-.201-.577-.351z"/>
+      <path d="M12.004 2C6.484 2 2 6.484 2 12.004c0 1.95.564 3.771 1.541 5.313L2 22l4.828-1.509A9.957 9.957 0 0 0 12.004 22C17.524 22 22 17.524 22 12.004 22 6.484 17.524 2 12.004 2zm0 18.274c-1.644 0-3.167-.478-4.457-1.303l-.32-.206-2.862.894.908-2.778-.225-.339A8.253 8.253 0 0 1 3.731 12.004c0-4.562 3.711-8.273 8.273-8.273 4.562 0 8.273 3.711 8.273 8.273 0 4.562-3.711 8.274-8.273 8.274z"/>
+    </svg>
+  </a>
+
+  <!-- Core Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>

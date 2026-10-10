@@ -205,10 +205,16 @@ function initHeaderAndNav() {
   const navLinks = document.querySelectorAll('.nav-links a');
   navLinks.forEach(link => {
     const href = link.getAttribute('href');
-    const isAboutActive = (filename === 'about.html' || filename === 'legacy.html') && href === 'about.html';
-    const isHomeActive = (filename === 'index.html' || filename === '') && href === 'index.html';
+    const isAboutActive = (filename === 'about.html' || filename === 'about' || filename === 'legacy.html' || filename === 'legacy') && (href === 'about.html' || href === 'about');
+    const isHomeActive = (filename === 'index.html' || filename === 'index' || filename === '') && (href === 'index.html' || href === 'index');
+    const isCapActive = (filename.startsWith('capabilities') || currentPath.includes('/capabilities')) && (href === 'capabilities.html' || href === 'capabilities');
+    const isResActive = (filename.startsWith('resources') || currentPath.includes('/resources')) && (href === 'resources.html' || href === 'resources');
+    const isProdActive = (filename.startsWith('products') || currentPath.includes('/products')) && (href === 'products.html' || href === 'products');
+    const isContactActive = (filename.startsWith('contact') || currentPath.includes('/contact')) && (href === 'contact.html' || href === 'contact');
+    const isServicesActive = (filename.startsWith('services') || currentPath.includes('/services')) && (href === 'services.html' || href === 'services');
+    const isProfileActive = (filename.startsWith('profile') || currentPath.includes('/profile')) && (href === 'profile.html' || href === 'profile');
 
-    if (href === filename || isAboutActive || isHomeActive) {
+    if (href === filename || isAboutActive || isHomeActive || isCapActive || isResActive || isProdActive || isContactActive || isServicesActive || isProfileActive) {
       link.classList.add('active');
     } else {
       link.classList.remove('active');
@@ -270,14 +276,33 @@ function initHeaderAndNav() {
     }
   }
 
-  // Navigation button redirection: Get Quote button links to WhatsApp chat
-  const ctaBtn = document.getElementById('cta-btn');
-  if (ctaBtn) {
-    ctaBtn.addEventListener('click', () => {
-      window.open('https://wa.me/919217484565', '_blank');
+  // Navigation button redirection: Get Quote button downloads Company Portfolio PDF
+  const ctaBtns = document.querySelectorAll('#cta-btn, .nav-cta');
+  ctaBtns.forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      downloadPortfolioPDF();
     });
-  }
+  });
 }
+
+// Global helper: Programmatically download company portfolio PDF
+function downloadPortfolioPDF() {
+  const pdfUrl = 'assets/NextGen-Engineering-Works-Company-Portfolio.pdf';
+  const fileName = 'NextGen-Engineering-Works-Company-Portfolio.pdf';
+  const link = document.createElement('a');
+  link.href = pdfUrl;
+  link.setAttribute('download', fileName);
+  link.style.display = 'none';
+  document.body.appendChild(link);
+  link.click();
+  setTimeout(() => {
+    if (document.body.contains(link)) {
+      document.body.removeChild(link);
+    }
+  }, 150);
+}
+window.downloadPortfolioPDF = downloadPortfolioPDF;
 
 // Helper: Load external scripts dynamically
 function loadScript(src) {
@@ -737,10 +762,75 @@ async function init() {
   // Initialize scroll-based logo animation
   initScrollLogo();
 
-  // Setup Page-Specific Logic
+// ==========================================================================
+// FAQ Accordion & TOC Observer Logic
+// ==========================================================================
+function initFaqAccordions() {
+  const faqQuestions = document.querySelectorAll('.faq-question');
+  faqQuestions.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      if (!item) return;
+      const isExpanded = item.classList.contains('active');
+      
+      const parentList = item.closest('.faq-list');
+      if (parentList) {
+        parentList.querySelectorAll('.faq-item').forEach(other => {
+          if (other !== item) {
+            other.classList.remove('active');
+            const otherBtn = other.querySelector('.faq-question');
+            if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      item.classList.toggle('active');
+      btn.setAttribute('aria-expanded', !isExpanded ? 'true' : 'false');
+    });
+  });
+}
+
+function initTocObserver() {
+  const tocLinks = document.querySelectorAll('.toc-list a');
+  if (tocLinks.length === 0) return;
+
+  const sections = [];
+  tocLinks.forEach(link => {
+    const targetId = link.getAttribute('href');
+    if (targetId && targetId.startsWith('#')) {
+      const targetEl = document.querySelector(targetId);
+      if (targetEl) {
+        sections.push({ link, targetEl });
+      }
+    }
+  });
+
+  if (sections.length === 0) return;
+
+  const observerCallback = () => {
+    const scrollPosition = window.scrollY + 160;
+    let currentActive = sections[0].link;
+
+    for (let i = 0; i < sections.length; i++) {
+      if (sections[i].targetEl.offsetTop <= scrollPosition) {
+        currentActive = sections[i].link;
+      }
+    }
+
+    tocLinks.forEach(l => l.classList.remove('active'));
+    currentActive.classList.add('active');
+  };
+
+  window.addEventListener('scroll', observerCallback, { passive: true });
+  observerCallback();
+}
+
+// Setup Page-Specific Logic
   initContactForm();
   initProductFilter();
   initProductGalleries();
+  initFaqAccordions();
+  initTocObserver();
 
   // Initialize Canvas Animation only if element is on current page
   if (canvas) {
