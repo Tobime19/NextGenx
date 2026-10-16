@@ -12,13 +12,13 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Product Catalog | NextGen Engineering Works</title>
-  <meta name="description" content="Explore the full product inventory of NextGen Engineering Works, including premium plastic moulds, vibrator tables, color mixers, and concrete mixers.">
+  <title>Our Products | NextGen Engineering Works</title>
+  <meta name="description" content="Explore the comprehensive industrial product catalogue of NextGen Engineering Works: heavy-duty plastic moulds, interlocking paver moulds, kerbstone dies, vibrator tables, and concrete mixers.">
   
   <!-- Modern Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   
   <!-- Styling -->
   <link rel="stylesheet" href="style.css">
@@ -32,7 +32,7 @@
       <div class="loader-bar-container">
         <div id="loader-bar" class="loader-bar"></div>
       </div>
-      <p id="loader-text" class="loader-text">Loading catalog items...</p>
+      <p id="loader-text" class="loader-text">Loading product catalogue...</p>
     </div>
   </div>
 
@@ -57,334 +57,192 @@
     </nav>
   </header>
 
-  <!-- Page Header -->
-  <section class="page-header">
-    <div class="container">
-      <span class="badge-pill">Product Catalog</span>
-      <h1 class="section-title" style="font-size: 3rem; max-width: 900px; line-height: 1.1;">Precision Industrial Catalogue</h1>
-      <p class="section-desc" style="max-width: 750px; margin-bottom: 2rem;">Browse our extensive range of high-tolerance plastic moulds, heavy consolidating vibrator tables, and industrial mixers engineered for durability.</p>
-      <div style="display: flex; gap: 12px;">
-        <a href="assets/NextGen-Engineering-Works-Company-Portfolio.pdf" download="NextGen-Engineering-Works-Company-Portfolio.pdf" class="btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 6px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-          Download Portfolio PDF
-        </a>
-      </div>
-    </div>
-  </section>
+  <!-- Main Catalogue Section -->
+  <main class="container" id="catalogue-main-container" style="padding-top: 6.5rem; padding-bottom: 5rem;">
+    
+    <!-- Breadcrumb Navigation -->
+    <nav class="catalogue-breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="breadcrumb-separator">/</span>
+      <span class="breadcrumb-current">Our Products</span>
+    </nav>
 
-  <!-- Product Filter and Search Bar -->
-  <section class="container" style="margin-bottom: 6rem;">
-    <div class="catalog-filter-bar">
-      <div class="filter-tabs">
-        <button class="filter-tab active" data-filter="all">All Products</button>
-        <button class="filter-tab" data-filter="moulds">Plastic Moulds</button>
-        <button class="filter-tab" data-filter="machinery">Machinery</button>
-        <button class="filter-tab" data-filter="custom">Custom Products</button>
+    <!-- Page Header Box -->
+    <section class="catalogue-header-box">
+      <div class="catalogue-header-top">
+        <div class="catalogue-header-intro">
+          <span class="badge-pill">B2B Manufacturing Catalogue</span>
+          <h1 class="catalogue-header-title">Our Products</h1>
+          <p class="catalogue-header-desc">
+            NextGen Engineering Works manufactures high-durability plastic moulds, vibrator tables, color mixers, and concrete mixers. Explore our comprehensive industrial product catalogue featuring verified reference prices, precision dimensions, and heavy-duty industrial specifications.
+          </p>
+        </div>
+        <div class="catalogue-header-actions">
+          <a href="assets/NextGen-Engineering-Works-Company-Portfolio.pdf" download="NextGen-Engineering-Works-Company-Portfolio.pdf" class="btn-pdf-download" title="Download Official Company Portfolio PDF">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Download Portfolio PDF
+          </a>
+          <a href="https://wa.me/919217484565?text=Hello%20NextGen%20Engineering%20Works%2C%20I%20would%20like%20to%20inquire%20about%20your%20products%20and%20catalogue%20pricing." target="_blank" rel="noopener noreferrer" class="btn-wa-header" title="Chat with Engineering Sales on WhatsApp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.301-.15-1.78-.878-2.056-.979-.275-.1-.476-.15-.677.15-.2.301-.777.979-.953 1.18-.175.201-.351.226-.652.075-.301-.15-1.271-.469-2.42-1.494-.894-.798-1.498-1.784-1.674-2.085-.175-.301-.019-.464.132-.614.136-.135.301-.351.452-.527.15-.175.201-.301.301-.502.1-.201.05-.376-.025-.526-.075-.15-.677-1.632-.928-2.234-.244-.587-.492-.507-.677-.516-.175-.008-.376-.01-.577-.01-.201 0-.527.075-.803.376s-1.054 1.029-1.054 2.509 1.079 2.91 1.229 3.111c.15.201 2.122 3.24 5.141 4.544.718.31 1.279.496 1.716.635.721.23 1.378.197 1.897.12.578-.087 1.78-.727 2.03-1.43.25-.702.25-1.304.175-1.43-.075-.126-.276-.201-.577-.351z"/>
+              <path d="M12.004 2C6.484 2 2 6.484 2 12.004c0 1.95.564 3.771 1.541 5.313L2 22l4.828-1.509A9.957 9.957 0 0 0 12.004 22C17.524 22 22 17.524 22 12.004 22 6.484 17.524 2 12.004 2zm0 18.274c-1.644 0-3.167-.478-4.457-1.303l-.32-.206-2.862.894.908-2.778-.225-.339A8.253 8.253 0 0 1 3.731 12.004c0-4.562 3.711-8.273 8.273-8.273 4.562 0 8.273 3.711 8.273 8.273 0 4.562-3.711 8.274-8.273 8.274z"/>
+            </svg>
+            WhatsApp Inquiry
+          </a>
+        </div>
       </div>
-      <div class="search-box">
-        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-        <input type="text" id="search-catalog" class="search-input" placeholder="Search catalog...">
+
+      <!-- Primary Search Field & Total Product Count -->
+      <div class="catalogue-search-row">
+        <div class="catalogue-search-wrapper">
+          <svg class="catalogue-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input 
+            type="text" 
+            id="catalogue-search-input" 
+            class="catalogue-search-input" 
+            placeholder="Search by product name, model code (e.g. NXG-...), material, or shape..." 
+            aria-label="Search product catalogue"
+          >
+          <button type="button" id="catalogue-search-clear" class="catalogue-search-clear" aria-label="Clear search input">✕</button>
+        </div>
+        <div class="catalogue-total-badge" id="catalogue-total-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+          <span id="catalogue-total-count">144 Products</span>
+        </div>
       </div>
+    </section>
+
+    <!-- Category Tabs Navigation -->
+    <section class="catalogue-category-section" aria-label="Product Categories">
+      <div class="catalogue-category-tabs" id="catalogue-category-tabs" role="tablist">
+        <!-- Rendered dynamically by products-catalogue.js -->
+        <button class="cat-filter-tab active" data-category="all">
+          <span>All Products</span>
+          <span class="cat-tab-badge">144</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Secondary Controls Bar: Subcategories, Unit Filter, Price Sorting -->
+    <section class="catalogue-controls-bar">
+      <div class="catalogue-controls-left">
+        <!-- Subcategory Dropdown Filter -->
+        <div class="control-group">
+          <label for="catalogue-subcategory-select" class="control-label">Subcategory:</label>
+          <select id="catalogue-subcategory-select" class="catalogue-select" aria-label="Filter by subcategory">
+            <option value="all">All Subcategories</option>
+          </select>
+        </div>
+
+        <!-- Price Unit Filter (Handles per-piece vs per-kg cleanly) -->
+        <div class="control-group">
+          <span class="control-label">Pricing Unit:</span>
+          <div class="unit-filters-group">
+            <button type="button" class="unit-filter-pill active" data-unit="all">All Units</button>
+            <button type="button" class="unit-filter-pill" data-unit="piece">Per Piece</button>
+            <button type="button" class="unit-filter-pill" data-unit="kg">Per Kg</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Price & Name Sorting -->
+      <div class="catalogue-controls-right">
+        <div class="control-group">
+          <label for="catalogue-sort-select" class="control-label">Sort By:</label>
+          <select id="catalogue-sort-select" class="catalogue-select" aria-label="Sort product catalogue">
+            <option value="default">Default (Catalogue)</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name-asc">Name: A to Z</option>
+            <option value="name-desc">Name: Z to A</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Active Filters Badges & Reset Bar -->
+    <div class="catalogue-active-filters-bar" id="catalogue-active-filters-bar"></div>
+
+    <!-- Results Status Line -->
+    <div class="catalogue-results-status">
+      <span id="catalogue-showing-text">Showing <strong>1–24</strong> of <strong>144</strong> Products</span>
+      <span style="font-size: 0.8rem; color: var(--text-muted); font-family: var(--font-mono);">Industrial Catalogue • Ready for Custom Production</span>
     </div>
 
-    <!-- Products Grid -->
-    <div class="products-grid">
-      <!-- Four Wheeler Number Plate Cover -->
-      <div class="product-card" data-category="moulds">
-        <div class="product-img-box product-gallery-container" id="number-plate-cover-gallery">
-          <span class="product-tag hot">Priority Product</span>
-          <img src="assets/number_plate_cover_1.jpg" alt="Four Wheeler Number Plate Cover - Horizontal View" class="gallery-main-img zoomable-img">
-          <video src="assets/bd.mp4" class="gallery-main-video" controls style="display: none; width: 100%; height: 100%; object-fit: contain;"></video>
-          
-          <!-- Zoom Overlay Icon -->
-          <div class="zoom-overlay" aria-label="Zoom image">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+    <!-- Responsive Products Grid -->
+    <div class="catalogue-grid" id="products-catalogue-grid" aria-live="polite">
+      <!-- Cards rendered dynamically by products-catalogue.js -->
+    </div>
+
+    <!-- Pagination Controls -->
+    <nav class="catalogue-pagination" id="catalogue-pagination" aria-label="Catalogue pagination">
+      <!-- Pagination rendered dynamically -->
+    </nav>
+
+  </main>
+
+  <!-- Product Details Modal Dialog -->
+  <div id="product-detail-modal" class="product-modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-product-name">
+    <div class="product-modal-dialog">
+      <button class="modal-close-btn" aria-label="Close product details dialog" onclick="window.NextGenCatalogue.closeModal()">✕</button>
+      
+      <div class="modal-content-grid">
+        <!-- Media Column -->
+        <div class="modal-media-col">
+          <div class="modal-img-container">
+            <img id="modal-product-img" src="" alt="Product Blueprint View">
+          </div>
+          <div class="modal-notice-card">
+            <strong>Manufacturing Specification:</strong>
+            Precision CAD blueprints and mould parameters displayed above. Ready for custom cavity manufacturing, virgin polymer compounding, and prompt nationwide delivery.
           </div>
         </div>
 
-        <!-- Gallery Thumbnails -->
-        <div class="gallery-thumbnails">
-          <img src="assets/number_plate_cover_1.jpg" alt="Four Wheeler Number Plate Cover - Horizontal View" class="gallery-thumb active">
-          <img src="assets/number_plate_cover_2.jpg" alt="Four Wheeler Number Plate Cover - Vertical View" class="gallery-thumb">
-          <!-- Video Thumbnail -->
-          <div class="gallery-thumb video-thumb" data-video="assets/bd.mp4">
-            <video src="assets/bd.mp4" muted preload="metadata"></video>
-            <div class="play-icon-overlay">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M8 5v14l11-7z"/></svg>
+        <!-- Information Column -->
+        <div class="modal-info-col">
+          <div class="modal-badge-row">
+            <span class="modal-sku-tag" id="modal-product-sku">NXG-000000</span>
+            <span class="modal-cat-tag" id="modal-product-category">Category</span>
+          </div>
+
+          <h2 class="modal-title" id="modal-product-name">Product Name</h2>
+
+          <!-- Pricing Bar -->
+          <div class="modal-price-bar">
+            <span class="modal-price-val" id="modal-product-price">₹00</span>
+            <span class="modal-price-unit" id="modal-product-unit">/ piece</span>
+            <span class="modal-moq-chip">MOQ: <span id="modal-product-moq">100 Pieces</span></span>
+          </div>
+
+          <!-- Specifications Table -->
+          <div class="modal-specs-wrapper" id="modal-specs-table">
+            <!-- Rendered dynamically -->
+          </div>
+
+          <!-- Modal Action Buttons -->
+          <div class="modal-actions-container">
+            <div class="modal-action-row">
+              <a href="#" id="modal-wa-btn" target="_blank" rel="noopener noreferrer" class="modal-btn-wa">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.472 14.382c-.301-.15-1.78-.878-2.056-.979-.275-.1-.476-.15-.677.15-.2.301-.777.979-.953 1.18-.175.201-.351.226-.652.075-.301-.15-1.271-.469-2.42-1.494-.894-.798-1.498-1.784-1.674-2.085-.175-.301-.019-.464.132-.614.136-.135.301-.351.452-.527.15-.175.201-.301.301-.502.1-.201.05-.376-.025-.526-.075-.15-.677-1.632-.928-2.234-.244-.587-.492-.507-.677-.516-.175-.008-.376-.01-.577-.01-.201 0-.527.075-.803.376s-1.054 1.029-1.054 2.509 1.079 2.91 1.229 3.111c.15.201 2.122 3.24 5.141 4.544.718.31 1.279.496 1.716.635.721.23 1.378.197 1.897.12.578-.087 1.78-.727 2.03-1.43.25-.702.25-1.304.175-1.43-.075-.126-.276-.201-.577-.351z"/>
+                  <path d="M12.004 2C6.484 2 2 6.484 2 12.004c0 1.95.564 3.771 1.541 5.313L2 22l4.828-1.509A9.957 9.957 0 0 0 12.004 22C17.524 22 22 17.524 22 12.004 22 6.484 17.524 2 12.004 2zm0 18.274c-1.644 0-3.167-.478-4.457-1.303l-.32-.206-2.862.894.908-2.778-.225-.339A8.253 8.253 0 0 1 3.731 12.004c0-4.562 3.711-8.273 8.273-8.273 4.562 0 8.273 3.711 8.273 8.273 0 4.562-3.711 8.274-8.273 8.274z"/>
+                </svg>
+                Inquire on WhatsApp
+              </a>
+              <a href="#" id="modal-quote-btn" class="modal-btn-quote">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                Get Custom Quote
+              </a>
             </div>
+            <a href="assets/NextGen-Engineering-Works-Company-Portfolio.pdf" download="NextGen-Engineering-Works-Company-Portfolio.pdf" class="btn-pdf-download" style="justify-content: center;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              Download Company Portfolio PDF
+            </a>
           </div>
         </div>
-
-        <div class="product-content">
-          <h3 class="product-title">Four Wheeler Number Plate Cover</h3>
-          <p class="product-desc">Premium quality, high-durability license plate frames designed for all standard four-wheelers. Features robust clip-lock mechanism and weather-resistant polymer construction.</p>
-          <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto;">
-            <a href="https://wa.me/919217484565?text=Hello%20NextGen%20Engineering%20Works%2C%20I%20would%20like%20to%20request%20technical%20specifications%20for%20the%20Four%20Wheeler%20Number%20Plate%20Cover." target="_blank" class="product-btn" style="background: var(--primary); border-color: var(--primary); color: #ffffff;">Request Tech Specs</a>
-            <a href="contact.html?product=Four%20Wheeler%20Number%20Plate%20Cover" class="product-btn">Inquire</a>
-          </div>
-        </div>
-      </div>
-      <!-- Dumble Mold -->
-      <div class="product-card" data-category="moulds">
-        <div class="product-img-box product-gallery-container" id="dumble-mold-gallery">
-          <span class="product-tag hot">Top Seller</span>
-          <img src="assets/dumble_mold_real.jpg" alt="Dumble Mold" class="gallery-main-img zoomable-img">
-          
-          <!-- Zoom Overlay Icon -->
-          <div class="zoom-overlay" aria-label="Zoom image">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
-          </div>
-        </div>
-
-        <!-- Gallery Thumbnails -->
-        <div class="gallery-thumbnails">
-          <img src="assets/dumble_mold_real.jpg" alt="Dumble Interlocking Paver Mold (Virgin Plastic)" class="gallery-thumb active">
-        </div>
-
-        <div class="product-content">
-          <h3 class="product-title">Dumble Mold</h3>
-          <p class="product-desc">High-density interlocking paver block mould designed for heavy load pavements and aesthetic finishes.</p>
-          <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto;">
-            <a href="https://wa.me/919217484565?text=Hello%20NextGen%20Engineering%20Works%2C%20I%20would%20like%20to%20request%20technical%20specifications%20for%20the%20Dumble%20Mold." target="_blank" class="product-btn" style="background: var(--primary); border-color: var(--primary); color: #ffffff;">Request Tech Specs</a>
-            <a href="contact.html?product=Dumble%20Mold" class="product-btn">Inquire</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Zebra Mold -->
-      <div class="product-card" data-category="moulds">
-        <div class="product-img-box product-gallery-container" id="zebra-mold-gallery">
-          <img src="assets/zebra_mold_real.jpg" alt="Zebra Mold" class="gallery-main-img zoomable-img">
-          
-          <!-- Zoom Overlay Icon -->
-          <div class="zoom-overlay" aria-label="Zoom image">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
-          </div>
-        </div>
-
-        <!-- Gallery Thumbnails -->
-        <div class="gallery-thumbnails">
-          <img src="assets/zebra_mold_real.jpg" alt="Zebra Interlocking Paver Mold (Virgin Plastic)" class="gallery-thumb active">
-        </div>
-
-        <div class="product-content">
-          <h3 class="product-title">Zebra Mold</h3>
-          <p class="product-desc">Robust line-patterned interlocking paver mould with exceptional wear resistance for commercial pathways.</p>
-          <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto;">
-            <a href="https://wa.me/919217484565?text=Hello%20NextGen%20Engineering%20Works%2C%20I%20would%20like%20to%20request%20technical%20specifications%20for%20the%20Zebra%20Mold." target="_blank" class="product-btn" style="background: var(--primary); border-color: var(--primary); color: #ffffff;">Request Tech Specs</a>
-            <a href="contact.html?product=Zebra%20Mold" class="product-btn">Inquire</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Vibrator Tables -->
-      <div class="product-card" data-category="machinery">
-        <div class="product-img-box product-gallery-container" id="vibrator-table-gallery">
-          <span class="product-tag">Heavy Duty</span>
-          <img src="assets/vibrator_gallery_1.jpg" alt="Vibrator Table - Model 1" class="gallery-main-img zoomable-img">
-          
-          <!-- Zoom Overlay Icon -->
-          <div class="zoom-overlay" aria-label="Zoom image">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
-          </div>
-        </div>
-
-        <!-- Gallery Thumbnails -->
-        <div class="gallery-thumbnails">
-          <img src="assets/vibrator_gallery_1.jpg" alt="Vibrator Table - Model 1 (Double Blue)" class="gallery-thumb active">
-          <img src="assets/vibrator_gallery_2.jpg" alt="Vibrator Table - Model 2 (Green)" class="gallery-thumb">
-          <img src="assets/vibrator_gallery_3.jpg" alt="Vibrator Table - Model 3 (Orange/Purple)" class="gallery-thumb">
-        </div>
-
-        <div class="product-content">
-          <h3 class="product-title">Vibrator Tables</h3>
-          <p class="product-desc">High-amplitude consolidation tables equipped with dual electric motors for perfect concrete compaction.</p>
-          <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto;">
-            <a href="https://wa.me/919217484565?text=Hello%20NextGen%20Engineering%20Works%2C%20I%20would%20like%20to%20request%20technical%20specifications%20for%20the%20Vibrator%20Tables." target="_blank" class="product-btn" style="background: var(--primary); border-color: var(--primary); color: #ffffff;">Request Tech Specs</a>
-            <a href="contact.html?product=Vibrator%20Table" class="product-btn">Inquire</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Designer Molds -->
-      <div class="product-card" data-category="moulds">
-        <div class="product-img-box product-gallery-container" id="designer-mold-gallery">
-          <img src="assets/designer_gallery_1.jpg" alt="Designer Mold - Model 1" class="gallery-main-img zoomable-img">
-          
-          <!-- Zoom Overlay Icon -->
-          <div class="zoom-overlay" aria-label="Zoom image">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
-          </div>
-        </div>
-
-        <!-- Gallery Thumbnails -->
-        <div class="gallery-thumbnails">
-          <img src="assets/designer_gallery_1.jpg" alt="Designer Paver Mold - Model 1 (Flower Cross)" class="gallery-thumb active">
-          <img src="assets/designer_gallery_2.jpg" alt="Designer Paver Mold - Model 2 (Square Grid)" class="gallery-thumb">
-          <img src="assets/designer_gallery_3.jpg" alt="Designer Paver Mold - Model 3 (Tri-lobe)" class="gallery-thumb">
-          <img src="assets/designer_gallery_4.jpg" alt="Designer Paver Mold - Model 4 (Tri-lobe Wave)" class="gallery-thumb">
-          <img src="assets/designer_gallery_5.jpg" alt="Designer Paver Mold - Model 5 (Square Star)" class="gallery-thumb">
-        </div>
-
-        <div class="product-content">
-          <h3 class="product-title">Designer Molds</h3>
-          <p class="product-desc">Architectural pathway and interlocking brick moulds designed with heavy-duty polymer for distinct surface textures.</p>
-          <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto;">
-            <a href="https://wa.me/919217484565?text=Hello%20NextGen%20Engineering%20Works%2C%20I%20would%20like%20to%20request%20technical%20specifications%20for%20the%20Designer%20Molds." target="_blank" class="product-btn" style="background: var(--primary); border-color: var(--primary); color: #ffffff;">Request Tech Specs</a>
-            <a href="contact.html?product=Designer%20Mold" class="product-btn">Inquire</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Color Mixers -->
-      <div class="product-card" data-category="machinery">
-        <div class="product-img-box product-gallery-container" id="color-mixer-gallery">
-          <img src="assets/mixer_gallery_3.jpg" alt="Industrial Color Mixer - Model 1" class="gallery-main-img zoomable-img">
-          <video src="WhatsApp Video 2026-07-04 at 00.39.33.mp4" class="gallery-main-video" controls style="display: none; width: 100%; height: 100%; object-fit: contain;"></video>
-          
-          <!-- Zoom Overlay Icon -->
-          <div class="zoom-overlay" aria-label="Zoom image">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
-          </div>
-        </div>
-
-        <!-- Gallery Thumbnails -->
-        <div class="gallery-thumbnails">
-          <img src="assets/mixer_gallery_3.jpg" alt="Industrial Color Mixer - Model 1 (Orange)" class="gallery-thumb active">
-          <img src="assets/mixer_gallery_1.jpg" alt="Industrial Color Mixer - Model 2 (Yellow/Green)" class="gallery-thumb">
-          <img src="assets/mixer_gallery_4.jpg" alt="Industrial Color Mixer - Model 3 (Green)" class="gallery-thumb">
-          <img src="assets/mixer_gallery_2.jpg" alt="Industrial Color Mixer - Model 4 (Green Side)" class="gallery-thumb">
-          <!-- Video Thumbnail -->
-          <div class="gallery-thumb video-thumb" data-video="WhatsApp Video 2026-07-04 at 00.39.33.mp4">
-            <video src="WhatsApp Video 2026-07-04 at 00.39.33.mp4" muted preload="metadata"></video>
-            <div class="play-icon-overlay">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M8 5v14l11-7z"/></svg>
-            </div>
-          </div>
-        </div>
-
-        <div class="product-content">
-          <h3 class="product-title">Color Mixers</h3>
-          <p class="product-desc">Homogeneous pigment blenders with high-torque gearboxes and wear-resistant mixing blades.</p>
-          <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto;">
-            <a href="https://wa.me/919217484565?text=Hello%20NextGen%20Engineering%20Works%2C%20I%20would%20like%20to%20request%20technical%20specifications%20for%20the%20Color%20Mixers." target="_blank" class="product-btn" style="background: var(--primary); border-color: var(--primary); color: #ffffff;">Request Tech Specs</a>
-            <a href="contact.html?product=Color%20Mixer" class="product-btn">Inquire</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Concrete Chair -->
-      <div class="product-card" data-category="moulds">
-        <div class="product-img-box product-gallery-container" id="concrete-chair-gallery">
-          <img src="assets/concrete_chair_1.jpg" alt="Concrete Chair Mold" class="gallery-main-img zoomable-img">
-          
-          <!-- Zoom Overlay Icon -->
-          <div class="zoom-overlay" aria-label="Zoom image">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
-          </div>
-        </div>
-
-        <!-- Gallery Thumbnails -->
-        <div class="gallery-thumbnails">
-          <img src="assets/concrete_chair_1.jpg" alt="Concrete Chair Mold - Full Set Molds" class="gallery-thumb active">
-          <img src="assets/concrete_chair_2.jpg" alt="Concrete Chair Mold - Side Structure Molds" class="gallery-thumb">
-        </div>
-
-        <div class="product-content">
-          <h3 class="product-title">Concrete Chair</h3>
-          <p class="product-desc">Heavy-duty interlocking moulds designed for casting robust and elegant garden benches and park chairs.</p>
-          <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto;">
-            <a href="https://wa.me/919217484565?text=Hello%20NextGen%20Engineering%20Works%2C%20I%20would%20like%20to%20request%20technical%20specifications%20for%20the%20Concrete%20Chair%20Mold." target="_blank" class="product-btn" style="background: var(--primary); border-color: var(--primary); color: #ffffff;">Request Tech Specs</a>
-            <a href="contact.html?product=Concrete%20Chair" class="product-btn">Inquire</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Concrete Mixers -->
-      <div class="product-card" data-category="machinery">
-        <div class="product-img-box product-gallery-container" id="concrete-mixer-gallery">
-          <span class="product-tag">New Model</span>
-          <img src="assets/concrete_mixer_1.jpg" alt="Concrete Mixer Machine" class="gallery-main-img zoomable-img">
-          
-          <!-- Zoom Overlay Icon -->
-          <div class="zoom-overlay" aria-label="Zoom image">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
-          </div>
-        </div>
-
-        <!-- Gallery Thumbnails -->
-        <div class="gallery-thumbnails">
-          <img src="assets/concrete_mixer_1.jpg" alt="Industrial Concrete Mixer - Front" class="gallery-thumb active">
-          <img src="assets/concrete_mixer_2.jpg" alt="Industrial Concrete Mixer - Mobile" class="gallery-thumb">
-          <img src="assets/concrete_mixer.png" alt="Concrete Mixer Machine" class="gallery-thumb">
-        </div>
-
-        <div class="product-content">
-          <h3 class="product-title">Concrete Mixers</h3>
-          <p class="product-desc">Mobile concrete mixing systems with pneumatic tire setup, optimized drum geometry, and diesel engine drives.</p>
-          <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto;">
-            <a href="https://wa.me/919217484565?text=Hello%20NextGen%20Engineering%20Works%2C%20I%20would%20like%20to%20request%20technical%20specifications%20for%20the%20Concrete%20Mixers." target="_blank" class="product-btn" style="background: var(--primary); border-color: var(--primary); color: #ffffff;">Request Tech Specs</a>
-            <a href="contact.html?product=Concrete%20Mixer" class="product-btn">Inquire</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Semi Hydraulic Press Machine -->
-      <div class="product-card" data-category="machinery">
-        <div class="product-img-box product-gallery-container" id="hydraulic-press-gallery">
-          <img src="assets/hydraulic_press_1.jpg" alt="Semi Hydraulic Press Machine" class="gallery-main-img zoomable-img">
-          
-          <!-- Zoom Overlay Icon -->
-          <div class="zoom-overlay" aria-label="Zoom image">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
-          </div>
-        </div>
-
-        <!-- Gallery Thumbnails -->
-        <div class="gallery-thumbnails">
-          <img src="assets/hydraulic_press_1.jpg" alt="Semi Hydraulic Press Machine - Front View" class="gallery-thumb active">
-          <img src="assets/hydraulic_press_2.jpg" alt="Semi Hydraulic Press Machine - Mould Set" class="gallery-thumb">
-          <img src="assets/hydraulic_press_3.jpg" alt="Semi Hydraulic Press Machine - Workshop Overview" class="gallery-thumb">
-          <img src="assets/hydraulic_press_4.jpg" alt="Semi Hydraulic Press Machine - Power Pack System" class="gallery-thumb">
-        </div>
-
-        <div class="product-content">
-          <h3 class="product-title">Semi Hydraulic Press</h3>
-          <p class="product-desc">Heavy-duty brick and block press with semi-automatic hydraulic cylinders. Perfect for casting high-strength interlocking pavers, hollow blocks, and bricks with precise manual operation.</p>
-          <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto;">
-            <a href="https://wa.me/919217484565?text=Hello%20NextGen%20Engineering%20Works%2C%20I%20would%20like%20to%20request%20technical%20specifications%20for%20the%20Semi%20Hydraulic%20Press%20Machine." target="_blank" class="product-btn" style="background: var(--primary); border-color: var(--primary); color: #ffffff;">Request Tech Specs</a>
-            <a href="contact.html?product=Semi%20Hydraulic%20Press" class="product-btn">Inquire</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Fully Automatic Hydraulic Press Machine -->
-      <div class="product-card" data-category="machinery">
-        <div class="product-img-box" style="background: #0b0f19; display: flex; align-items: center; justify-content: center;">
-          <video src="WhatsApp Video 2026-07-04 at 00.42.23.mp4" controls style="width: 100%; height: 100%; object-fit: contain;" preload="metadata"></video>
-        </div>
-
-        <div class="product-content">
-          <h3 class="product-title">Fully Automatic Hydraulic Press</h3>
-          <p class="product-desc">Fully automated industrial brick and block machine powered by high-capacity hydraulic power pack systems. Features automated touch-button cycles for high-volume production of premium interlocking bricks and high-strength concrete blocks.</p>
-          <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto;">
-            <a href="https://wa.me/919217484565?text=Hello%20NextGen%20Engineering%20Works%2C%20I%20would%20like%20to%20request%20technical%20specifications%20for%20the%20Fully%20Automatic%20Hydraulic%20Press%20Machine." target="_blank" class="product-btn" style="background: var(--primary); border-color: var(--primary); color: #ffffff;">Request Tech Specs</a>
-            <a href="contact.html?product=Fully%20Automatic%20Hydraulic%20Press" class="product-btn">Inquire</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Bespoke Design Card -->
-      <div class="product-card custom-cta-card" data-category="custom">
-        <div class="cap-icon-box" style="width: 48px; height: 48px; border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 24px; height: 24px;"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
-        </div>
-        <h3 class="product-title">Bespoke Design</h3>
-        <p class="product-desc">Need a custom mould pattern or specialized machinery? Connect with our R&D team directly on WhatsApp.</p>
-        <a href="https://wa.me/919217484565?text=Hello%20NextGen%20Engineering%20Works%2C%20I%20would%20like%20to%20consult%20about%20a%20custom%20mould%20or%20machinery%20design." target="_blank" class="product-btn" style="background: var(--primary); border-color: var(--primary); color: #ffffff; width: 100%; margin-top: auto;">Contact R&D Support</a>
       </div>
     </div>
-  </section>
+  </div>
 
   <!-- Certifications Bar -->
   <section class="certifications-bar">
@@ -432,9 +290,9 @@
         <div>
           <h4 class="footer-col-title">Solutions</h4>
           <ul class="footer-links">
-            <li><a href="products.html?category=moulds">Plastic Moulding</a></li>
-            <li><a href="products.html?category=custom">CNC Components</a></li>
-            <li><a href="products.html?category=machinery">Mixing Systems</a></li>
+            <li><a href="products.html?category=paver-moulds">Paver Moulding</a></li>
+            <li><a href="products.html?category=tile-moulds">Tile Moulding</a></li>
+            <li><a href="products.html?category=machinery">Industrial Mixers & Tables</a></li>
             <li><a href="services.html">Consulting</a></li>
           </ul>
         </div>
@@ -466,7 +324,7 @@
     </div>
   </footer>
 
-    <!-- Floating WhatsApp Widget -->
+  <!-- Floating WhatsApp Widget -->
   <a href="https://wa.me/919217484565?text=Hello%20NextGen%20Engineering%20Works%2C%20I%20would%20like%20to%20inquire%20about%20your%20products%20and%20services." target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp">
     <span class="whatsapp-tooltip">Chat with us on WhatsApp</span>
     <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true">
@@ -475,20 +333,9 @@
     </svg>
   </a>
 
-  <!-- Image Zoom Lightbox Modal -->
-  <div id="image-lightbox" class="lightbox-modal" aria-hidden="true" role="dialog">
-    <button class="lightbox-close" aria-label="Close modal">✕</button>
-    <button class="lightbox-nav prev" aria-label="Previous image">❮</button>
-    <div class="lightbox-content">
-      <img id="lightbox-img" src="" alt="Zoomed Product View">
-      <video id="lightbox-video" controls style="display: none; max-width: 100%; max-height: 75vh; border-radius: var(--radius-lg);"></video>
-      <div id="lightbox-caption" class="lightbox-caption"></div>
-    </div>
-    <button class="lightbox-nav next" aria-label="Next image">❯</button>
-  </div>
-
-  <!-- Core Scripts -->
+  <!-- Catalogue Dataset & Controller Scripts -->
+  <script src="products-data.js"></script>
+  <script src="products-catalogue.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
-
