@@ -145,7 +145,7 @@
 
   // Format Quote URL
   function getQuoteUrl(product) {
-    return `contact.html?product=${encodeURIComponent(product.name)}#inquiry-form-section`;
+    return getWhatsAppUrl(product);
   }
 
   // Filter & Search Logic

@@ -210,11 +210,10 @@ function initHeaderAndNav() {
     const isCapActive = (filename.startsWith('capabilities') || currentPath.includes('/capabilities')) && (href === 'capabilities.html' || href === 'capabilities');
     const isResActive = (filename.startsWith('resources') || currentPath.includes('/resources')) && (href === 'resources.html' || href === 'resources');
     const isProdActive = (filename.startsWith('products') || currentPath.includes('/products')) && (href === 'products.html' || href === 'products');
-    const isContactActive = (filename.startsWith('contact') || currentPath.includes('/contact')) && (href === 'contact.html' || href === 'contact');
     const isServicesActive = (filename.startsWith('services') || currentPath.includes('/services')) && (href === 'services.html' || href === 'services');
     const isProfileActive = (filename.startsWith('profile') || currentPath.includes('/profile')) && (href === 'profile.html' || href === 'profile');
 
-    if (href === filename || isAboutActive || isHomeActive || isCapActive || isResActive || isProdActive || isContactActive || isServicesActive || isProfileActive) {
+    if (href === filename || isAboutActive || isHomeActive || isCapActive || isResActive || isProdActive || isServicesActive || isProfileActive) {
       link.classList.add('active');
     } else {
       link.classList.remove('active');
